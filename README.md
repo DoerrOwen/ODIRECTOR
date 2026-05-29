@@ -31,28 +31,17 @@ pip install fal-client anthropic pyyaml python-dotenv
 
 ## Setup
 
-### 1. Create your vault
+### 1. Create your project
 
-Copy `vault_template/` to your Obsidian vault location and rename it to your project name:
+Run `init.py` to create the full folder structure and a `bible.md` template:
 
-```
-~/Documents/MyVault/
-  MyProject/
-    Shot Prompts/
-    Characters/
-    Approved Stills/
-    Rejected Stills/
-    Animated Clips/
-    Final Frames/
-    Voiceovers/
-      Approved/
-      Rejected/
-    Reference Images/
-    Story Documents/
-    bible.md         ← configure this
+```bash
+python3 init.py "My Project"
 ```
 
-Open the folder in Obsidian as a vault.
+This creates `My Project/` inside your vault root with all required folders, a `bible.md` ready to configure, and a `.env` placeholder for your API keys.
+
+Open the vault root folder in Obsidian as a vault.
 
 ### 2. Configure `bible.md`
 
