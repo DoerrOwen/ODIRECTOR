@@ -31,17 +31,33 @@ pip install fal-client anthropic pyyaml python-dotenv
 
 ## Setup
 
-### 1. Create your project
+### 1. Clone into your Obsidian vault
 
-Run `init.py` to create the full folder structure and a `bible.md` template:
+Clone this repository directly into your Obsidian vault folder. ODIRECTOR lives alongside your projects inside the vault:
 
 ```bash
+cd ~/Documents/MyVault
+git clone https://github.com/yourusername/ODIRECTOR
+```
+
+Open `~/Documents/MyVault` as your vault in Obsidian. Set `ODIRECTOR_VAULT` to point to it:
+
+```bash
+export ODIRECTOR_VAULT=~/Documents/MyVault
+```
+
+Or add it to your shell profile to make it permanent.
+
+### 2. Create your project
+
+Run `init.py` from inside the cloned repo to scaffold a new project:
+
+```bash
+cd ODIRECTOR
 python3 init.py "My Project"
 ```
 
-This creates `My Project/` inside your vault root with all required folders, a `bible.md` ready to configure, and a `.env` placeholder for your API keys.
-
-Open the vault root folder in Obsidian as a vault.
+This creates `My Project/` inside your vault with all required folders, a `bible.md` ready to configure, and a `.env` placeholder for your API keys.
 
 ### 2. Configure `bible.md`
 
